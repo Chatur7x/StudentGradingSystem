@@ -27,19 +27,29 @@ A lightweight Java console application for managing student records, grades, and
 
 ```
 StudentGradingSystem/
-├── src/main/java/com/grading/
-│   ├── Main.java              # Entry point & CLI menu
-│   ├── models/
-│   │   └── Student.java     # Student entity (OOP)
-│   ├── services/
-│   │   └── GradingService.java  # Business logic
-│   └── utils/
-│       ├── Validator.java   # Input validation
-│       └── FileHandler.java # File I/O operations
-├── students.csv            # Sample CSV data
-├── students.ser            # Binary serialized data
-└── README.md
+├── 📂 src/main/java/com/grading/
+│   ├── 📄 Main.java                  # Entry point & CLI menu
+│   ├── 📂 models/
+│   │   └── 📄 Student.java            # Student entity (OOP)
+│   ├── 📂 services/
+│   │   └── 📄 GradingService.java    # Business logic
+│   └── 📂 utils/
+│       ├── 📄 Validator.java          # Input validation
+│       └── 📄 FileHandler.java        # File I/O operations
+├── 📄 students.csv                    # Sample CSV data
+├── 📄 students.ser                    # Binary serialized data
+├── 📄 README.md                       # Documentation
+└── 📄 .gitignore                     # Git ignore rules
 ```
+
+### 📦 Package Architecture
+
+| Package | Responsibility |
+|---------|---------------|
+| `com.grading` | Main entry point |
+| `com.grading.models` | Data entities |
+| `com.grading.services` | Business logic |
+| `com.grading.utils` | Utilities & helpers |
 
 ## 💻 Usage
 
