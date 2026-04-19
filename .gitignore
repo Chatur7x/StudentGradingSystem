@@ -1,0 +1,20 @@
+# Compiled files
+bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backup
+*~
+
+# Serialized (can regenerate)
+students.ser
