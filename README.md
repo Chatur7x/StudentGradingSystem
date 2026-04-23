@@ -51,18 +51,25 @@ StudentGradingSystem/
 | `com.grading.services` | Business logic |
 | `com.grading.utils` | Utilities & helpers |
 
-## 💻 Usage
+## 💻 How to Run
 
-### Compile
+### Option 1: Compile & Run (Manual)
 
 ```bash
-javac -d bin src/main/java/com/grading/**/*.java
+# 1. Create bin folder
+mkdir bin
+
+# 2. Compile all Java files
+javac -d bin src/main/java/com/grading/Main.java src/main/java/com/grading/models/*.java src/main/java/com/grading/services/*.java src/main/java/com/grading/utils/*.java
+
+# 3. Run the program
+java -cp bin com.grading.Main
 ```
 
-### Run
+### Option 2: Run Direct (No Compile)
 
 ```bash
-java -cp bin com.grading.Main
+java src/main/java/com/grading/Main.java
 ```
 
 ### Menu Options
